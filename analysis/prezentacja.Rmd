@@ -1,15 +1,13 @@
 ---
-title: "prezentacja"
-author: "MSokol-creator"
-date: "2026-12-08"
-output: workflowr::wflow_html
-editor_options:
-  chunk_output_type: console
+title: "Prezentacja — Moje pasje i zainteresowania"
+output:
+  workflowr::wflow_html:
+    toc: false
 ---
 
-## Introduction
+Poniżej znajduje się prezentacja wykonana w **Quarto** (plik źródłowy `slajdy.qmd`), poświęcona moim pasjom i zainteresowaniom. 
 
-```{r}
+* **Sterowanie slajdami:** Kliknij w okno prezentacji i używaj strzałek na klawiaturze (`←` / `→`).
+* **Pełny ekran:** Naciśnij klawisz **`F`** na klawiaturze lub [otwórz prezentację w nowej karcie](slajdy.html){target="_blank"}.
 
-```
-
+<iframe src="slajdy.html" width="100%" height="550px" style="border: 1px solid #ccc; border-radius: 6px;"></iframe>
