@@ -1,15 +1,36 @@
 ---
-title: "cv"
-author: "MSokol-creator"
-date: "2026-12-08"
-output: workflowr::wflow_html
-editor_options:
-  chunk_output_type: console
+title: "Curriculum Vitae"
+output:
+  workflowr::wflow_html:
+    toc: true
+    toc_float: true
 ---
 
-## Introduction
+## Dane podstawowe
 
-```{r}
+* **Imię i nazwisko:** Michał Sokół
+* **E-mail:** amamf.exe@gmail.com
+* **GitHub:** [MSokol-creator](https://github.com/MSokol-creator)
+* **Miasto:** Poznań
 
-```
+---
 
+## Wykształcenie
+
+* **2024 – obecnie:** Uniwersytet Przyrodniczy w Poznaniu — kierunek: *Informatyka i Inżynieria danych * studia inżynierskie
+* **2020 – 2024:** Zespół Szkół im. Gen. Dezyderego Chłapowskiego
+
+---
+
+## Umiejętności
+
+* **Programowanie i analiza danych:** R (`dplyr`, `ggplot2`, `R Markdown`, `workflowr`), Quarto
+* **Narzędzia:** RStudio, Git, GitHub, pakiet MS Office, C#, C++, SQL
+* **Języki obce:** Język angielski (poziom B2)
+
+---
+
+## Projekty i doświadczenie
+
+* **Strona internetowa i analiza danych w R (2026):** Stworzenie reprodukowalnej witryny w pakiecie `workflowr`, przetwarzanie zbiorów danych w `dplyr`, tworzenie wizualizacji w `ggplot2` oraz prezentacji w Quarto.
+* 

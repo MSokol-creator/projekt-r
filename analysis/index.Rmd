@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "Strona główna"
 site: workflowr::wflow_site
 output:
   workflowr::wflow_html:
@@ -8,4 +8,12 @@ editor_options:
   chunk_output_type: console
 ---
 
-Welcome to my research website.
+## O mnie
+
+Nazywam się **Michał Sokół** i jestem studentem kierunku **Informatyka i Inżynieria Danych** na **Uniwersytecie Przyrodniczym w Poznaniu**. 
+
+Niniejsza strona internetowa stanowi projekt zaliczeniowy z przedmiotu **Programowanie w R** i została wygenerowana w całości przy użyciu pakietu **workflowr** w środowisku RStudio.
+
+## Moja uczelnia
+
+![Budynek uczelni](uczelnia.jpg){width=60%}
