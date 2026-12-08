@@ -33,4 +33,4 @@ output:
 ## Projekty i doświadczenie
 
 * **Strona internetowa i analiza danych w R (2026):** Stworzenie reprodukowalnej witryny w pakiecie `workflowr`, przetwarzanie zbiorów danych w `dplyr`, tworzenie wizualizacji w `ggplot2` oraz prezentacji w Quarto.
-* 
+

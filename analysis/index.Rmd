@@ -10,10 +10,10 @@ editor_options:
 
 ## O mnie
 
-Nazywam się **Michał Sokół** i jestem studentem kierunku **Informatyka i Inżynieria Danych** na **Uniwersytecie Przyrodniczym w Poznaniu**. 
+Nazywam się **Michał Sokół** i jestem studentem kierunku **Informatyka i Inżynieria danych** (studia inżynierskie) na **Uniwersytecie Przyrodniczym w Poznaniu**.
 
-Niniejsza strona internetowa stanowi projekt zaliczeniowy z przedmiotu **Programowanie w R** i została wygenerowana w całości przy użyciu pakietu **workflowr** w środowisku RStudio.
+Niniejsza strona internetowa stanowi projekt zaliczeniowy z przedmiotu **Programowanie w R** i została wykonana w całości przy użyciu pakietu **workflowr** w środowisku RStudio.
 
 ## Moja uczelnia
 
-![Budynek uczelni](uczelnia.jpg){width=60%}
+![Uniwersytet Przyrodniczy w Poznaniu](uczelnia.jpg){width=65%}
