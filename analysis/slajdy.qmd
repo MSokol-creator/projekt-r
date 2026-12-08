@@ -1,0 +1,60 @@
+---
+title: "Moje pasje i zainteresowania"
+subtitle: "Prezentacja w Quarto na zaliczenie przedmiotu Programowanie w R"
+author: "Michał Sokół"
+format:
+  revealjs:
+    theme: moon
+    slide-number: true
+    transition: slide
+---
+
+## O czym będzie ta prezentacja?
+
+* Kilka słów o moich głównych zainteresowaniach poza studiami
+* **Pasja 1:** Analiza danych i programowanie
+* **Pasja 2:** Sport i aktywność fizyczna (np. bieganie / siłownia)
+* **Pasja 3:** Gry komputerowe i nowe technologie
+* Podsumowanie i cele na najbliższy rok
+
+---
+
+## Pasja 1: Programowanie i analiza danych
+
+* Tworzenie skryptów oraz automatyzacja zadań w **R**, **C#**, **C++** oraz **SQL**
+* Eksploracja zbiorów danych i szukanie ukrytych zależności
+* Wizualizacja wyników za pomocą pakietu `ggplot2`
+
+![Środowisko pracy analityka danych](uczelnia.jpg){width=45%}
+
+---
+
+## Pasja 2: Aktywność fizyczna i treningi
+
+* Regularny ruch pozwala zachować równowagę po godzinach spędzonych przed komputerem
+* Monitorowanie postępów treningowych (czas, dystans, tętno) w formie danych
+* Poniżej przykładowa wizualizacja postępów biegowych wygenerowana bezpośrednio w R
+
+---
+
+## Moje treningi w liczbach (wykres w R)
+
+```{r wykres-treningi, echo=FALSE, fig.width=8, fig.height=4.5}
+library(ggplot2)
+
+# Przykładowe dane treningowe z ostatnich 6 miesięcy
+treningi <- data.frame(
+  Miesiac = factor(c("Sty", "Lut", "Mar", "Kwi", "Maj", "Cze"),
+                   levels = c("Sty", "Lut", "Mar", "Kwi", "Maj", "Cze")),
+  Dystans_km = c(42, 55, 68, 80, 95, 110)
+)
+
+ggplot(treningi, aes(x = Miesiac, y = Dystans_km, group = 1)) +
+  geom_line(color = "#38bdf8", linewidth = 1.5) +
+  geom_point(color = "#f43f5e", size = 4) +
+  labs(
+    title = "Miesięczny dystans biegowy w pierwszym półroczu",
+    x = "Miesiąc",
+    y = "Przebyty dystans (km)"
+  ) +
+  theme_minimal(base_size = 14)
