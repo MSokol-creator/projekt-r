@@ -1,14 +1,16 @@
-name: projekt-r
+name: "projekt-r"
 output_dir: ../docs
 navbar:
-  title: projekt-r
+  title: "Projekt R"
   left:
   - text: Home
     href: index.html
-  - text: About
-    href: about.html
-  - text: License
-    href: license.html
+  - text: CV
+    href: cv.html
+  - text: Analiza danych
+    href: analiza.html
+  - text: Prezentacja
+    href: prezentacja.html
   right:
   - icon: fab fa-github
     text: Source code
